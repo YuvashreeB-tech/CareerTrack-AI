@@ -8,9 +8,9 @@ import "./App.css";
 import JobForm from "./components/JobForm";
 import JobList from "./components/JobList";
 
-const API_URL = "http://localhost:5000/api/jobs";
-const AI_URL = "http://localhost:5000/api/ai/analyze-resume";
-const PDF_URL = "http://localhost:5000/api/ai/upload-resume";
+const API_URL = "https://careertrack-ai-gg7o.onrender.com/api/jobs";
+const AI_URL = "https://careertrack-ai-gg7o.onrender.com/api/ai/analyze-resume";
+const PDF_URL = "https://careertrack-ai-gg7o.onrender.com/api/ai/upload-resume";
 
 function App() {
   const [page, setPage] = useState("dashboard");
