@@ -1,0 +1,414 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7fc;
+  color: #1e293b;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: linear-gradient(180deg, #172554, #1e3a8a);
+  color: white;
+  padding: 30px 18px;
+}
+
+.sidebar h2 {
+  font-size: 23px;
+  margin: 0 0 45px;
+  letter-spacing: 0.3px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #dbeafe;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.sidebar button:hover {
+  background: #344f91;
+  color: white;
+  transform: translateX(3px);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+}
+
+.main h1 {
+  font-size: 30px;
+  color: #172554;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.main > p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card h2 {
+  font-size: 30px;
+  color: #2563eb;
+  margin-bottom: 5px;
+}
+
+/* =========================
+   JOB FORM
+========================= */
+
+.job-form {
+  background: white;
+  padding: 28px;
+  margin: 25px 0;
+  border-radius: 14px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.job-form input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 14px 0;
+  border: 1px solid #dbe2ee;
+  border-radius: 8px;
+  outline: none;
+}
+
+.job-form input:focus,
+.main textarea:focus,
+.main input[type="file"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.job-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.job-form button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   JOB CARDS
+========================= */
+
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 22px;
+  margin: 16px 0;
+  border-radius: 12px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.job-card select {
+  padding: 10px;
+  border: 1px solid #dbe2ee;
+  border-radius: 7px;
+  background: white;
+}
+
+.job-card button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 7px;
+}
+
+.job-card button:hover {
+  background: #dc2626;
+}
+
+.job-card a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+/* =========================
+   AI RESUME ANALYZER
+========================= */
+
+.ai-results {
+  margin-top: 25px;
+  padding: 28px;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.ai-results h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.ai-analysis {
+  line-height: 1.8;
+  color: #334155;
+  font-size: 15px;
+}
+
+.ai-analysis h3 {
+  color: #1e40af;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.ai-analysis h2 {
+  color: #1e40af;
+}
+
+.ai-analysis p {
+  margin-bottom: 15px;
+}
+
+.ai-analysis ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.ai-analysis li {
+  margin-bottom: 8px;
+}
+
+.ai-analysis strong {
+  color: #0f172a;
+}
+
+.ai-analysis hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 20px 0;
+}
+
+.ai-analysis em {
+  color: #64748b;
+}
+
+/* =========================
+   RESUME MATCH SCORE
+========================= */
+
+.match-score {
+  background: #eff6ff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.match-score h3 {
+  color: #334155;
+}
+
+.match-score h1 {
+  color: #16a34a;
+  font-size: 46px;
+  margin: 10px 0;
+}
+
+.score-bar {
+  width: 100%;
+  height: 12px;
+  background: #dbeafe;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.score-progress {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+/* =========================
+   AI FORM INPUTS
+========================= */
+
+.main textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0 20px;
+  border: 1px solid #dbe2ee;
+  border-radius: 9px;
+  outline: none;
+  resize: vertical;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.main input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin: 15px 0;
+  border: 1px dashed #93aee0;
+  border-radius: 9px;
+  background: #f8faff;
+}
+
+/* AI Analyzer buttons */
+.main .card > button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 8px 8px 8px 0;
+}
+
+.main .card > button:hover {
+  background: #1d4ed8;
+}
+
+.main .card > button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.main .card hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 25px 0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    padding: 18px;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 15px;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin: 4px;
+    padding: 11px;
+  }
+
+  .main {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 500px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .job-card {
+    flex-wrap: wrap;
+  }
+
+  .main h1 {
+    font-size: 25px;
+  }
+
+  .card,
+  .job-form {
+    padding: 18px;
+  }
+}
