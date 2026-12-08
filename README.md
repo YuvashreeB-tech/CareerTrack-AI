@@ -1,8 +1,12 @@
-# CareerTrack AI – AI-Powered Job Application Tracker
+# 🚀 CareerTrack AI – AI-Powered Job Application Tracker
 
 CareerTrack AI is a full-stack web application that helps job seekers manage their job applications and analyze their resumes using Artificial Intelligence.
 
-## Features
+🌐 **Live Demo:** https://careertrack-ai-liard.vercel.app/
+
+💻 **GitHub Repository:** https://github.com/YuvashreeB-tech/CareerTrack-AI
+
+## ✨ Features
 
 - **Job Application Management:** Add, view, update and delete job applications.
 - **Application Status Tracking:** Track applications by status.
@@ -10,7 +14,7 @@ CareerTrack AI is a full-stack web application that helps job seekers manage the
 - **PDF Resume Upload:** Upload a PDF resume and extract its text automatically.
 - **Resume Match Score:** View an estimated match score and AI-generated suggestions.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Frontend**
 - React.js
@@ -28,35 +32,36 @@ CareerTrack AI is a full-stack web application that helps job seekers manage the
 - pdf-parse
 
 **Database**
-- MongoDB
+- MongoDB Atlas
 - Mongoose
 
 **AI Integration**
 - Google Gemini API
 
-## Project Structure
+**Deployment**
+- Vercel – Frontend
+- Render – Backend
+
+## 📁 Project Structure
 
 ```text
 CareerTrack-AI/
-│
 ├── backend/
 │   ├── models/
 │   ├── routes/
 │   ├── server.js
 │   └── package.json
-│
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
 │   │   ├── App.jsx
 │   │   └── App.css
 │   └── package.json
-│
 ├── .gitignore
 └── README.md
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -82,12 +87,10 @@ GEMINI_API_KEY=your_gemini_api_key
 Start the backend:
 
 ```bash
-npx nodemon server.js
+node server.js
 ```
 
-Backend runs at:
-
-`http://localhost:5000`
+Backend runs at: `http://localhost:5000`
 
 ### 3. Setup Frontend
 
@@ -99,11 +102,9 @@ npm install
 npm run dev
 ```
 
-Frontend runs at:
+Frontend runs at: `http://localhost:5173`
 
-`http://localhost:5173`
-
-## How It Works
+## 🔄 How It Works
 
 1. Add your job applications with company and role details.
 2. Track application progress and update statuses.
@@ -112,19 +113,19 @@ Frontend runs at:
 5. Let Gemini AI analyze your resume.
 6. Review the match score and AI-generated feedback.
 
-## Future Improvements
+## 🔮 Future Improvements
 
 - User authentication and individual dashboards.
 - Application deadline reminders.
 - Email notifications.
 - Job recommendations based on resume skills.
-- Deployment for public access.
+- Advanced application analytics.
 
-## Author
+## 👩‍💻 Author
 
 **Yuvashree B**
 
-GitHub: [YuvashreeB-tech](https://github.com/YuvashreeB-tech)
+GitHub: https://github.com/YuvashreeB-tech
 
 ---
 
